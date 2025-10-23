@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            display: grid;
+            grid-template-columns: 200px 200px 200px;
+            gap: 10px;
+            height: 300px;
+            margin: 30px;
+        }
+        .class1{
+            background-color: aquamarine;
+            grid-column: 1/3;
+        }
+        .class2{
+            background-color: burlywood;
+            grid-row: 1/4;
+            grid-column: 3/4;
+        }
+        .class3{
+            background-color: chocolate;
+            grid-row: 2/4;
+        }
+        .class4{
+            background-color: lawngreen;
+            grid-row: 2/4;
+        }
+    </style>
+</head>
+<body>
+    <a href="./index.html">Go Back</a>
+    <div class="parent">
+        <div class="class1">Rose</div>
+        <div class="class2">Lilly</div>
+        <div class="class3">Jasmin</div>
+        <div class="class4">MariGold</div>
+    </div>
+</body>
+</html>
